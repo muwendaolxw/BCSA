@@ -1,0 +1,3458 @@
+{
+  "t77_001": [
+    {
+      "id": "role1",
+      "query": "large metal cutters",
+      "requirement": "Display a recognizable large metal cutters."
+    },
+    {
+      "id": "role2",
+      "query": "sealed packing carton",
+      "requirement": "Display a recognizable sealed packing carton."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_002": [
+    {
+      "id": "role1",
+      "query": "electric cooking range",
+      "requirement": "Display a recognizable electric cooking range."
+    },
+    {
+      "id": "role2",
+      "query": "stacked sleeping bunks",
+      "requirement": "Display a recognizable stacked sleeping bunks."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_003": [
+    {
+      "id": "role1",
+      "query": "laundry bleach jug",
+      "requirement": "Display a recognizable laundry bleach jug."
+    },
+    {
+      "id": "role2",
+      "query": "rolling tool trolley",
+      "requirement": "Display a recognizable rolling tool trolley."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_004": [
+    {
+      "id": "role1",
+      "query": "office monitor on stand",
+      "requirement": "Display a recognizable office monitor on stand."
+    },
+    {
+      "id": "role2",
+      "query": "stone campfire ring",
+      "requirement": "Display a recognizable stone campfire ring."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_005": [
+    {
+      "id": "role1",
+      "query": "L shaped work desk",
+      "requirement": "Display a recognizable L shaped work desk."
+    },
+    {
+      "id": "role2",
+      "query": "round dining surface",
+      "requirement": "Display a recognizable round dining surface."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_006": [
+    {
+      "id": "role1",
+      "query": "low chest of drawers",
+      "requirement": "Display a recognizable low chest of drawers."
+    },
+    {
+      "id": "role2",
+      "query": "pail with a carrying handle",
+      "requirement": "Display a recognizable pail with a carrying handle."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_007": [
+    {
+      "id": "role1",
+      "query": "woodcutting hand saw",
+      "requirement": "Display a recognizable woodcutting hand saw."
+    },
+    {
+      "id": "role2",
+      "query": "workshop clamping vise",
+      "requirement": "Display a recognizable workshop clamping vise."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_008": [
+    {
+      "id": "role1",
+      "query": "rubber drain unblocker",
+      "requirement": "Display a recognizable rubber drain unblocker."
+    },
+    {
+      "id": "role2",
+      "query": "kitchen oven unit",
+      "requirement": "Display a recognizable kitchen oven unit."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_009": [
+    {
+      "id": "role1",
+      "query": "channel navigation buoy",
+      "requirement": "Display a recognizable channel navigation buoy."
+    },
+    {
+      "id": "role2",
+      "query": "kitchen cooking pot",
+      "requirement": "Display a recognizable kitchen cooking pot."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_010": [
+    {
+      "id": "role1",
+      "query": "bottle storage rack",
+      "requirement": "Display a recognizable bottle storage rack."
+    },
+    {
+      "id": "role2",
+      "query": "folding warning board for a slippery floor",
+      "requirement": "Display a recognizable folding warning board for a slippery floor."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_011": [
+    {
+      "id": "role1",
+      "query": "ornamental plate",
+      "requirement": "Display a recognizable ornamental plate."
+    },
+    {
+      "id": "role2",
+      "query": "three person couch",
+      "requirement": "Display a recognizable three person couch."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_012": [
+    {
+      "id": "role1",
+      "query": "household cleaning spray",
+      "requirement": "Display a recognizable household cleaning spray."
+    },
+    {
+      "id": "role2",
+      "query": "bundle of bare twigs",
+      "requirement": "Display a recognizable bundle of bare twigs."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_013": [
+    {
+      "id": "role1",
+      "query": "electronic sports watch",
+      "requirement": "Display a recognizable electronic sports watch."
+    },
+    {
+      "id": "role2",
+      "query": "plastic storage tub",
+      "requirement": "Display a recognizable plastic storage tub."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_014": [
+    {
+      "id": "role1",
+      "query": "automobile under a protective sheet",
+      "requirement": "Display a recognizable automobile under a protective sheet."
+    },
+    {
+      "id": "role2",
+      "query": "open shelving for books",
+      "requirement": "Display a recognizable open shelving for books."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_015": [
+    {
+      "id": "role1",
+      "query": "freestanding full length mirror",
+      "requirement": "Display a recognizable freestanding full length mirror."
+    },
+    {
+      "id": "role2",
+      "query": "round dinner plate",
+      "requirement": "Display a recognizable round dinner plate."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_016": [
+    {
+      "id": "role1",
+      "query": "compact microwave cooker",
+      "requirement": "Display a recognizable compact microwave cooker."
+    },
+    {
+      "id": "role2",
+      "query": "lamp with boxy shade",
+      "requirement": "Display a recognizable lamp with boxy shade."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_017": [
+    {
+      "id": "role1",
+      "query": "elongated bed cushion",
+      "requirement": "Display a recognizable elongated bed cushion."
+    },
+    {
+      "id": "role2",
+      "query": "freestanding reading lamp",
+      "requirement": "Display a recognizable freestanding reading lamp."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_018": [
+    {
+      "id": "role1",
+      "query": "overhead kitchen cupboard",
+      "requirement": "Display a recognizable overhead kitchen cupboard."
+    },
+    {
+      "id": "role2",
+      "query": "high counter stool",
+      "requirement": "Display a recognizable high counter stool."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_019": [
+    {
+      "id": "role1",
+      "query": "portable notebook computer",
+      "requirement": "Display a recognizable portable notebook computer."
+    },
+    {
+      "id": "role2",
+      "query": "gripping pliers",
+      "requirement": "Display a recognizable gripping pliers."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_020": [
+    {
+      "id": "role1",
+      "query": "claw hammer",
+      "requirement": "Display a recognizable claw hammer."
+    },
+    {
+      "id": "role2",
+      "query": "tumble dryer",
+      "requirement": "Display a recognizable tumble dryer."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_021": [
+    {
+      "id": "role1",
+      "query": "framed wall artwork",
+      "requirement": "Display a recognizable framed wall artwork."
+    },
+    {
+      "id": "role2",
+      "query": "rectangular flower trough",
+      "requirement": "Display a recognizable rectangular flower trough."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_022": [
+    {
+      "id": "role1",
+      "query": "stemmed drinking goblets",
+      "requirement": "Display a recognizable stemmed drinking goblets."
+    },
+    {
+      "id": "role2",
+      "query": "manual bicycle pump",
+      "requirement": "Display a recognizable manual bicycle pump."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_023": [
+    {
+      "id": "role1",
+      "query": "wooden storage casks",
+      "requirement": "Display a recognizable wooden storage casks."
+    },
+    {
+      "id": "role2",
+      "query": "stack of reading books",
+      "requirement": "Display a recognizable stack of reading books."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_024": [
+    {
+      "id": "role1",
+      "query": "wheel for spinning yarn",
+      "requirement": "Display a recognizable wheel for spinning yarn."
+    },
+    {
+      "id": "role2",
+      "query": "outdoor escape staircase",
+      "requirement": "Display a recognizable outdoor escape staircase."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_025": [
+    {
+      "id": "role1",
+      "query": "public park trash basket",
+      "requirement": "Display a recognizable public park trash basket."
+    },
+    {
+      "id": "role2",
+      "query": "wall mounted sconce",
+      "requirement": "Display a recognizable wall mounted sconce."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_026": [
+    {
+      "id": "role1",
+      "query": "countertop smoothie mixer",
+      "requirement": "Display a recognizable countertop smoothie mixer."
+    },
+    {
+      "id": "role2",
+      "query": "decorative pottery vase",
+      "requirement": "Display a recognizable decorative pottery vase."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_027": [
+    {
+      "id": "role1",
+      "query": "orange root vegetable",
+      "requirement": "Display a recognizable orange root vegetable."
+    },
+    {
+      "id": "role2",
+      "query": "roll of first aid tape",
+      "requirement": "Display a recognizable roll of first aid tape."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_028": [
+    {
+      "id": "role1",
+      "query": "typing keypad for a desktop PC",
+      "requirement": "Display a recognizable typing keypad for a desktop PC."
+    },
+    {
+      "id": "role2",
+      "query": "bathroom vanity basin",
+      "requirement": "Display a recognizable bathroom vanity basin."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_029": [
+    {
+      "id": "role1",
+      "query": "gold colored flower vase",
+      "requirement": "Display a recognizable gold colored flower vase."
+    },
+    {
+      "id": "role2",
+      "query": "garden sprinkler can with handle",
+      "requirement": "Display a recognizable garden sprinkler can with handle."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_030": [
+    {
+      "id": "role1",
+      "query": "short shelf unit",
+      "requirement": "Display a recognizable short shelf unit."
+    },
+    {
+      "id": "role2",
+      "query": "souvenir picture cards",
+      "requirement": "Display a recognizable souvenir picture cards."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_031": [
+    {
+      "id": "role1",
+      "query": "dish washing appliance",
+      "requirement": "Display a recognizable dish washing appliance."
+    },
+    {
+      "id": "role2",
+      "query": "aerosol oil spray",
+      "requirement": "Display a recognizable aerosol oil spray."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_032": [
+    {
+      "id": "role1",
+      "query": "long tailed rodent",
+      "requirement": "Display a recognizable long tailed rodent."
+    },
+    {
+      "id": "role2",
+      "query": "medieval carved figure",
+      "requirement": "Display a recognizable medieval carved figure."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_033": [
+    {
+      "id": "role1",
+      "query": "stadium floodlight",
+      "requirement": "Display a recognizable stadium floodlight."
+    },
+    {
+      "id": "role2",
+      "query": "leather reclining chair",
+      "requirement": "Display a recognizable leather reclining chair."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_034": [
+    {
+      "id": "role1",
+      "query": "cushioned hallway bench",
+      "requirement": "Display a recognizable cushioned hallway bench."
+    },
+    {
+      "id": "role2",
+      "query": "L shaped couch",
+      "requirement": "Display a recognizable L shaped couch."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_035": [
+    {
+      "id": "role1",
+      "query": "doorway floor mat",
+      "requirement": "Display a recognizable doorway floor mat."
+    },
+    {
+      "id": "role2",
+      "query": "mobility chair with wheels",
+      "requirement": "Display a recognizable mobility chair with wheels."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_036": [
+    {
+      "id": "role1",
+      "query": "bags of potting compost",
+      "requirement": "Display a recognizable bags of potting compost."
+    },
+    {
+      "id": "role2",
+      "query": "pair of walking crutches",
+      "requirement": "Display a recognizable pair of walking crutches."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_037": [
+    {
+      "id": "role1",
+      "query": "waterproof work boots",
+      "requirement": "Display a recognizable waterproof work boots."
+    },
+    {
+      "id": "role2",
+      "query": "fire service truck",
+      "requirement": "Display a recognizable fire service truck."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_038": [
+    {
+      "id": "role1",
+      "query": "dock walkway section",
+      "requirement": "Display a recognizable dock walkway section."
+    },
+    {
+      "id": "role2",
+      "query": "sack of construction cement",
+      "requirement": "Display a recognizable sack of construction cement."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_039": [
+    {
+      "id": "role1",
+      "query": "radio receiver with handle",
+      "requirement": "Display a recognizable radio receiver with handle."
+    },
+    {
+      "id": "role2",
+      "query": "bristle floor broom",
+      "requirement": "Display a recognizable bristle floor broom."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_040": [
+    {
+      "id": "role1",
+      "query": "upright floor mirror",
+      "requirement": "Display a recognizable upright floor mirror."
+    },
+    {
+      "id": "role2",
+      "query": "tall pantry unit",
+      "requirement": "Display a recognizable tall pantry unit."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_041": [
+    {
+      "id": "role1",
+      "query": "playground slide",
+      "requirement": "Display a recognizable playground slide."
+    },
+    {
+      "id": "role2",
+      "query": "sculpted horse bust",
+      "requirement": "Display a recognizable sculpted horse bust."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_042": [
+    {
+      "id": "role1",
+      "query": "wooden stirring utensil",
+      "requirement": "Display a recognizable wooden stirring utensil."
+    },
+    {
+      "id": "role2",
+      "query": "open trash container",
+      "requirement": "Display a recognizable open trash container."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_043": [
+    {
+      "id": "role1",
+      "query": "two wheel motorbike",
+      "requirement": "Display a recognizable two wheel motorbike."
+    },
+    {
+      "id": "role2",
+      "query": "gamepad with thumb controls",
+      "requirement": "Display a recognizable gamepad with thumb controls."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_044": [
+    {
+      "id": "role1",
+      "query": "whole cooking onion",
+      "requirement": "Display a recognizable whole cooking onion."
+    },
+    {
+      "id": "role2",
+      "query": "exhaust hood above a stove",
+      "requirement": "Display a recognizable exhaust hood above a stove."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_045": [
+    {
+      "id": "role1",
+      "query": "protected industrial wall lamp",
+      "requirement": "Display a recognizable protected industrial wall lamp."
+    },
+    {
+      "id": "role2",
+      "query": "mobile power generator",
+      "requirement": "Display a recognizable mobile power generator."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_046": [
+    {
+      "id": "role1",
+      "query": "matching reference book volumes",
+      "requirement": "Display a recognizable matching reference book volumes."
+    },
+    {
+      "id": "role2",
+      "query": "pocket flashlight",
+      "requirement": "Display a recognizable pocket flashlight."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_047": [
+    {
+      "id": "role1",
+      "query": "wall shelf with brackets",
+      "requirement": "Display a recognizable wall shelf with brackets."
+    },
+    {
+      "id": "role2",
+      "query": "coffee drinking mug",
+      "requirement": "Display a recognizable coffee drinking mug."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_048": [
+    {
+      "id": "role1",
+      "query": "metal candle stands",
+      "requirement": "Display a recognizable metal candle stands."
+    },
+    {
+      "id": "role2",
+      "query": "compact audio speaker",
+      "requirement": "Display a recognizable compact audio speaker."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_049": [
+    {
+      "id": "role1",
+      "query": "portable photo camera",
+      "requirement": "Display a recognizable portable photo camera."
+    },
+    {
+      "id": "role2",
+      "query": "sewing machine with needle arm",
+      "requirement": "Display a recognizable sewing machine with needle arm."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_050": [
+    {
+      "id": "role1",
+      "query": "factory pipe assembly",
+      "requirement": "Display a recognizable factory pipe assembly."
+    },
+    {
+      "id": "role2",
+      "query": "patrol automobile",
+      "requirement": "Display a recognizable patrol automobile."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_051": [
+    {
+      "id": "role1",
+      "query": "bath duck",
+      "requirement": "Display a recognizable bath duck."
+    },
+    {
+      "id": "role2",
+      "query": "city passenger bus",
+      "requirement": "Display a recognizable city passenger bus."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_052": [
+    {
+      "id": "role1",
+      "query": "farm tractor with large rear wheels",
+      "requirement": "Display a recognizable farm tractor with large rear wheels."
+    },
+    {
+      "id": "role2",
+      "query": "nightstand with drawers",
+      "requirement": "Display a recognizable nightstand with drawers."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_053": [
+    {
+      "id": "role1",
+      "query": "barbershop reclining seat",
+      "requirement": "Display a recognizable barbershop reclining seat."
+    },
+    {
+      "id": "role2",
+      "query": "upright kitchen fridge",
+      "requirement": "Display a recognizable upright kitchen fridge."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_054": [
+    {
+      "id": "role1",
+      "query": "double door cabinet",
+      "requirement": "Display a recognizable double door cabinet."
+    },
+    {
+      "id": "role2",
+      "query": "open bed pickup",
+      "requirement": "Display a recognizable open bed pickup."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_055": [
+    {
+      "id": "role1",
+      "query": "low side table",
+      "requirement": "Display a recognizable low side table."
+    },
+    {
+      "id": "role2",
+      "query": "simple rung ladder",
+      "requirement": "Display a recognizable simple rung ladder."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_056": [
+    {
+      "id": "role1",
+      "query": "portable fire suppression cylinder",
+      "requirement": "Display a recognizable portable fire suppression cylinder."
+    },
+    {
+      "id": "role2",
+      "query": "outdoor surveillance camera",
+      "requirement": "Display a recognizable outdoor surveillance camera."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_057": [
+    {
+      "id": "role1",
+      "query": "glass wine containers",
+      "requirement": "Display a recognizable glass wine containers."
+    },
+    {
+      "id": "role2",
+      "query": "outdoor shade umbrella",
+      "requirement": "Display a recognizable outdoor shade umbrella."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_058": [
+    {
+      "id": "role1",
+      "query": "ceramic tea pot",
+      "requirement": "Display a recognizable ceramic tea pot."
+    },
+    {
+      "id": "role2",
+      "query": "old fashioned travel luggage",
+      "requirement": "Display a recognizable old fashioned travel luggage."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_059": [
+    {
+      "id": "role1",
+      "query": "decorative ceiling pendant",
+      "requirement": "Display a recognizable decorative ceiling pendant."
+    },
+    {
+      "id": "role2",
+      "query": "home writing desk",
+      "requirement": "Display a recognizable home writing desk."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_060": [
+    {
+      "id": "role1",
+      "query": "red cap mushroom",
+      "requirement": "Display a recognizable red cap mushroom."
+    },
+    {
+      "id": "role2",
+      "query": "public coin telephone",
+      "requirement": "Display a recognizable public coin telephone."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_061": [
+    {
+      "id": "role1",
+      "query": "insulated drink flask",
+      "requirement": "Display a recognizable insulated drink flask."
+    },
+    {
+      "id": "role2",
+      "query": "wooden dining seat",
+      "requirement": "Display a recognizable wooden dining seat."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_062": [
+    {
+      "id": "role1",
+      "query": "outdoor cooling unit",
+      "requirement": "Display a recognizable outdoor cooling unit."
+    },
+    {
+      "id": "role2",
+      "query": "hanging lantern fixture",
+      "requirement": "Display a recognizable hanging lantern fixture."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_063": [
+    {
+      "id": "role1",
+      "query": "mail collection box",
+      "requirement": "Display a recognizable mail collection box."
+    },
+    {
+      "id": "role2",
+      "query": "windowed wall panel",
+      "requirement": "Display a recognizable windowed wall panel."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_064": [
+    {
+      "id": "role1",
+      "query": "green cactus in pot",
+      "requirement": "Display a recognizable green cactus in pot."
+    },
+    {
+      "id": "role2",
+      "query": "red fruit apple",
+      "requirement": "Display a recognizable red fruit apple."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_065": [
+    {
+      "id": "role1",
+      "query": "table with a cloth cover",
+      "requirement": "Display a recognizable table with a cloth cover."
+    },
+    {
+      "id": "role2",
+      "query": "circular low table",
+      "requirement": "Display a recognizable circular low table."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_066": [
+    {
+      "id": "role1",
+      "query": "street traffic signal",
+      "requirement": "Display a recognizable street traffic signal."
+    },
+    {
+      "id": "role2",
+      "query": "worn rubber vehicle tyre",
+      "requirement": "Display a recognizable worn rubber vehicle tyre."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_067": [
+    {
+      "id": "role1",
+      "query": "narrow bed for one",
+      "requirement": "Display a recognizable narrow bed for one."
+    },
+    {
+      "id": "role2",
+      "query": "shop checkout register",
+      "requirement": "Display a recognizable shop checkout register."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_068": [
+    {
+      "id": "role1",
+      "query": "eating fork",
+      "requirement": "Display a recognizable eating fork."
+    },
+    {
+      "id": "role2",
+      "query": "adjustable spanner",
+      "requirement": "Display a recognizable adjustable spanner."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_069": [
+    {
+      "id": "role1",
+      "query": "small horse figurine",
+      "requirement": "Display a recognizable small horse figurine."
+    },
+    {
+      "id": "role2",
+      "query": "pedal bicycle",
+      "requirement": "Display a recognizable pedal bicycle."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_070": [
+    {
+      "id": "role1",
+      "query": "sculpted ocean ray",
+      "requirement": "Display a recognizable sculpted ocean ray."
+    },
+    {
+      "id": "role2",
+      "query": "analog hanging clock",
+      "requirement": "Display a recognizable analog hanging clock."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_071": [
+    {
+      "id": "role1",
+      "query": "musical string instrument resembling a small guitar",
+      "requirement": "Display a recognizable musical string instrument resembling a small guitar."
+    },
+    {
+      "id": "role2",
+      "query": "wick lamp",
+      "requirement": "Display a recognizable wick lamp."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_072": [
+    {
+      "id": "role1",
+      "query": "thin display television",
+      "requirement": "Display a recognizable thin display television."
+    },
+    {
+      "id": "role2",
+      "query": "soft armchair",
+      "requirement": "Display a recognizable soft armchair."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_073": [
+    {
+      "id": "role1",
+      "query": "stacked washer and dryer",
+      "requirement": "Display a recognizable stacked washer and dryer."
+    },
+    {
+      "id": "role2",
+      "query": "yellow lawn weed",
+      "requirement": "Display a recognizable yellow lawn weed."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_074": [
+    {
+      "id": "role1",
+      "query": "swiveling office chair",
+      "requirement": "Display a recognizable swiveling office chair."
+    },
+    {
+      "id": "role2",
+      "query": "cushioned footstool",
+      "requirement": "Display a recognizable cushioned footstool."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_075": [
+    {
+      "id": "role1",
+      "query": "old two way radio",
+      "requirement": "Display a recognizable old two way radio."
+    },
+    {
+      "id": "role2",
+      "query": "fleshy desert succulent",
+      "requirement": "Display a recognizable fleshy desert succulent."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_076": [
+    {
+      "id": "role1",
+      "query": "rectangular oil container",
+      "requirement": "Display a recognizable rectangular oil container."
+    },
+    {
+      "id": "role2",
+      "query": "roadside stop marker",
+      "requirement": "Display a recognizable roadside stop marker."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_077": [
+    {
+      "id": "role1",
+      "query": "seed starter cells",
+      "requirement": "Display a recognizable seed starter cells."
+    },
+    {
+      "id": "role2",
+      "query": "cut timber log",
+      "requirement": "Display a recognizable cut timber log."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_078": [
+    {
+      "id": "role1",
+      "query": "leather treatment container",
+      "requirement": "Display a recognizable leather treatment container."
+    },
+    {
+      "id": "role2",
+      "query": "spiked sea shell",
+      "requirement": "Display a recognizable spiked sea shell."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_079": [
+    {
+      "id": "role1",
+      "query": "loaf of baked bread",
+      "requirement": "Display a recognizable loaf of baked bread."
+    },
+    {
+      "id": "role2",
+      "query": "vendor coffee trolley",
+      "requirement": "Display a recognizable vendor coffee trolley."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_080": [
+    {
+      "id": "role1",
+      "query": "bath towel stand",
+      "requirement": "Display a recognizable bath towel stand."
+    },
+    {
+      "id": "role2",
+      "query": "kitchen corner cupboard",
+      "requirement": "Display a recognizable kitchen corner cupboard."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_081": [
+    {
+      "id": "role1",
+      "query": "outdoor water fountain",
+      "requirement": "Display a recognizable outdoor water fountain."
+    },
+    {
+      "id": "role2",
+      "query": "freestanding blackboard",
+      "requirement": "Display a recognizable freestanding blackboard."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_082": [
+    {
+      "id": "role1",
+      "query": "metal cooking pan",
+      "requirement": "Display a recognizable metal cooking pan."
+    },
+    {
+      "id": "role2",
+      "query": "hardball batting club",
+      "requirement": "Display a recognizable hardball batting club."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_083": [
+    {
+      "id": "role1",
+      "query": "lion face carving",
+      "requirement": "Display a recognizable lion face carving."
+    },
+    {
+      "id": "role2",
+      "query": "tropical leaf plant",
+      "requirement": "Display a recognizable tropical leaf plant."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_084": [
+    {
+      "id": "role1",
+      "query": "office document printer",
+      "requirement": "Display a recognizable office document printer."
+    },
+    {
+      "id": "role2",
+      "query": "round living room rug",
+      "requirement": "Display a recognizable round living room rug."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_085": [
+    {
+      "id": "role1",
+      "query": "short stone boundary wall",
+      "requirement": "Display a recognizable short stone boundary wall."
+    },
+    {
+      "id": "role2",
+      "query": "small oil dispenser",
+      "requirement": "Display a recognizable small oil dispenser."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_086": [
+    {
+      "id": "role1",
+      "query": "long bathing tub",
+      "requirement": "Display a recognizable long bathing tub."
+    },
+    {
+      "id": "role2",
+      "query": "freight lorry",
+      "requirement": "Display a recognizable freight lorry."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_087": [
+    {
+      "id": "role1",
+      "query": "freestanding garment stand",
+      "requirement": "Display a recognizable freestanding garment stand."
+    },
+    {
+      "id": "role2",
+      "query": "backless wooden seat",
+      "requirement": "Display a recognizable backless wooden seat."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_088": [
+    {
+      "id": "role1",
+      "query": "pull down projection surface",
+      "requirement": "Display a recognizable pull down projection surface."
+    },
+    {
+      "id": "role2",
+      "query": "paper roll holder",
+      "requirement": "Display a recognizable paper roll holder."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_089": [
+    {
+      "id": "role1",
+      "query": "painted park seat",
+      "requirement": "Display a recognizable painted park seat."
+    },
+    {
+      "id": "role2",
+      "query": "handheld treasure detector",
+      "requirement": "Display a recognizable handheld treasure detector."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_090": [
+    {
+      "id": "role1",
+      "query": "laboratory glassware set",
+      "requirement": "Display a recognizable laboratory glassware set."
+    },
+    {
+      "id": "role2",
+      "query": "desktop computer tower",
+      "requirement": "Display a recognizable desktop computer tower."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_091": [
+    {
+      "id": "role1",
+      "query": "bunch of yellow bananas",
+      "requirement": "Display a recognizable bunch of yellow bananas."
+    },
+    {
+      "id": "role2",
+      "query": "navigation compass",
+      "requirement": "Display a recognizable navigation compass."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_092": [
+    {
+      "id": "role1",
+      "query": "garden fence panel",
+      "requirement": "Display a recognizable garden fence panel."
+    },
+    {
+      "id": "role2",
+      "query": "hanging cage light",
+      "requirement": "Display a recognizable hanging cage light."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_093": [
+    {
+      "id": "role1",
+      "query": "curved shower cubicle",
+      "requirement": "Display a recognizable curved shower cubicle."
+    },
+    {
+      "id": "role2",
+      "query": "can of cleaning powder",
+      "requirement": "Display a recognizable can of cleaning powder."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_094": [
+    {
+      "id": "role1",
+      "query": "electric water boiler",
+      "requirement": "Display a recognizable electric water boiler."
+    },
+    {
+      "id": "role2",
+      "query": "metal entrance gate",
+      "requirement": "Display a recognizable metal entrance gate."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_095": [
+    {
+      "id": "role1",
+      "query": "clump of grass",
+      "requirement": "Display a recognizable clump of grass."
+    },
+    {
+      "id": "role2",
+      "query": "cluster of small rocks",
+      "requirement": "Display a recognizable cluster of small rocks."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_096": [
+    {
+      "id": "role1",
+      "query": "media console for television",
+      "requirement": "Display a recognizable media console for television."
+    },
+    {
+      "id": "role2",
+      "query": "computer pointing mouse",
+      "requirement": "Display a recognizable computer pointing mouse."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_097": [
+    {
+      "id": "role1",
+      "query": "striped road cone",
+      "requirement": "Display a recognizable striped road cone."
+    },
+    {
+      "id": "role2",
+      "query": "video game system",
+      "requirement": "Display a recognizable video game system."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_098": [
+    {
+      "id": "role1",
+      "query": "curtain for a shower",
+      "requirement": "Display a recognizable curtain for a shower."
+    },
+    {
+      "id": "role2",
+      "query": "printed electronics board",
+      "requirement": "Display a recognizable printed electronics board."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_099": [
+    {
+      "id": "role1",
+      "query": "broadleaf deciduous tree",
+      "requirement": "Display a recognizable broadleaf deciduous tree."
+    },
+    {
+      "id": "role2",
+      "query": "pop up bread toaster",
+      "requirement": "Display a recognizable pop up bread toaster."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_100": [
+    {
+      "id": "role1",
+      "query": "stone boulder",
+      "requirement": "Display a recognizable stone boulder."
+    },
+    {
+      "id": "role2",
+      "query": "wooden picnic table",
+      "requirement": "Display a recognizable wooden picnic table."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_101": [
+    {
+      "id": "role1",
+      "query": "rooftop television aerial",
+      "requirement": "Display a recognizable rooftop television aerial."
+    },
+    {
+      "id": "role2",
+      "query": "garage shutter",
+      "requirement": "Display a recognizable garage shutter."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_102": [
+    {
+      "id": "role1",
+      "query": "houseplant in a pot",
+      "requirement": "Display a recognizable houseplant in a pot."
+    },
+    {
+      "id": "role2",
+      "query": "kitchen island with countertop",
+      "requirement": "Display a recognizable kitchen island with countertop."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_103": [
+    {
+      "id": "role1",
+      "query": "bedside alarm timepiece",
+      "requirement": "Display a recognizable bedside alarm timepiece."
+    },
+    {
+      "id": "role2",
+      "query": "manual food grinder",
+      "requirement": "Display a recognizable manual food grinder."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_104": [
+    {
+      "id": "role1",
+      "query": "marine predator figurine shaped like a shark",
+      "requirement": "Display a recognizable marine predator figurine shaped like a shark."
+    },
+    {
+      "id": "role2",
+      "query": "bench mounted boring machine",
+      "requirement": "Display a recognizable bench mounted boring machine."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_105": [
+    {
+      "id": "role1",
+      "query": "cup for pencils",
+      "requirement": "Display a recognizable cup for pencils."
+    },
+    {
+      "id": "role2",
+      "query": "two cushion loveseat",
+      "requirement": "Display a recognizable two cushion loveseat."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_106": [
+    {
+      "id": "role1",
+      "query": "fan with overhead blades",
+      "requirement": "Display a recognizable fan with overhead blades."
+    },
+    {
+      "id": "role2",
+      "query": "storage crate with reinforced corners",
+      "requirement": "Display a recognizable storage crate with reinforced corners."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_107": [
+    {
+      "id": "role1",
+      "query": "table spoon",
+      "requirement": "Display a recognizable table spoon."
+    },
+    {
+      "id": "role2",
+      "query": "bull face wall trophy",
+      "requirement": "Display a recognizable bull face wall trophy."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_108": [
+    {
+      "id": "role1",
+      "query": "pair of headphones",
+      "requirement": "Display a recognizable pair of headphones."
+    },
+    {
+      "id": "role2",
+      "query": "yellow taxi vehicle",
+      "requirement": "Display a recognizable yellow taxi vehicle."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ],
+  "t77_109": [
+    {
+      "id": "role1",
+      "query": "square carpet",
+      "requirement": "Display a recognizable square carpet."
+    },
+    {
+      "id": "role2",
+      "query": "tabletop photo frame",
+      "requirement": "Display a recognizable tabletop photo frame."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role5",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    }
+  ],
+  "t77_110": [
+    {
+      "id": "role1",
+      "query": "cat garden ornament",
+      "requirement": "Display a recognizable cat garden ornament."
+    },
+    {
+      "id": "role2",
+      "query": "garden wheelbarrow",
+      "requirement": "Display a recognizable garden wheelbarrow."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_111": [
+    {
+      "id": "role1",
+      "query": "motion sensor lamp",
+      "requirement": "Display a recognizable motion sensor lamp."
+    },
+    {
+      "id": "role2",
+      "query": "large leafy indoor tree",
+      "requirement": "Display a recognizable large leafy indoor tree."
+    },
+    {
+      "id": "role3",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_112": [
+    {
+      "id": "role1",
+      "query": "coiled watering hose",
+      "requirement": "Display a recognizable coiled watering hose."
+    },
+    {
+      "id": "role2",
+      "query": "laboratory gas burner",
+      "requirement": "Display a recognizable laboratory gas burner."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_113": [
+    {
+      "id": "role1",
+      "query": "compact passenger car",
+      "requirement": "Display a recognizable compact passenger car."
+    },
+    {
+      "id": "role2",
+      "query": "front loading washer",
+      "requirement": "Display a recognizable front loading washer."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    }
+  ],
+  "t77_114": [
+    {
+      "id": "role1",
+      "query": "carved timber serving bowl",
+      "requirement": "Display a recognizable carved timber serving bowl."
+    },
+    {
+      "id": "role2",
+      "query": "wide bed for two",
+      "requirement": "Display a recognizable wide bed for two."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    }
+  ],
+  "t77_115": [
+    {
+      "id": "role1",
+      "query": "whale ornament",
+      "requirement": "Display a recognizable whale ornament."
+    },
+    {
+      "id": "role2",
+      "query": "slice of frosted cake",
+      "requirement": "Display a recognizable slice of frosted cake."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_116": [
+    {
+      "id": "role1",
+      "query": "desktop paper stapler",
+      "requirement": "Display a recognizable desktop paper stapler."
+    },
+    {
+      "id": "role2",
+      "query": "elephant carving",
+      "requirement": "Display a recognizable elephant carving."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_117": [
+    {
+      "id": "role1",
+      "query": "small bedside light",
+      "requirement": "Display a recognizable small bedside light."
+    },
+    {
+      "id": "role2",
+      "query": "aerosol paint cans",
+      "requirement": "Display a recognizable aerosol paint cans."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_118": [
+    {
+      "id": "role1",
+      "query": "circular reading glasses",
+      "requirement": "Display a recognizable circular reading glasses."
+    },
+    {
+      "id": "role2",
+      "query": "bathroom commode",
+      "requirement": "Display a recognizable bathroom commode."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_119": [
+    {
+      "id": "role1",
+      "query": "industrial lifting crane",
+      "requirement": "Display a recognizable industrial lifting crane."
+    },
+    {
+      "id": "role2",
+      "query": "conifer with pointed crown",
+      "requirement": "Display a recognizable conifer with pointed crown."
+    },
+    {
+      "id": "role3",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role4",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_120": [
+    {
+      "id": "role1",
+      "query": "street lighting pole",
+      "requirement": "Display a recognizable street lighting pole."
+    },
+    {
+      "id": "role2",
+      "query": "palm with fronds",
+      "requirement": "Display a recognizable palm with fronds."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_121": [
+    {
+      "id": "role1",
+      "query": "drip coffee machine",
+      "requirement": "Display a recognizable drip coffee machine."
+    },
+    {
+      "id": "role2",
+      "query": "yellow citrus fruit",
+      "requirement": "Display a recognizable yellow citrus fruit."
+    },
+    {
+      "id": "role3",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_122": [
+    {
+      "id": "role1",
+      "query": "laundry basket",
+      "requirement": "Display a recognizable laundry basket."
+    },
+    {
+      "id": "role2",
+      "query": "cut tree base",
+      "requirement": "Display a recognizable cut tree base."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_123": [
+    {
+      "id": "role1",
+      "query": "emergency ambulance vehicle",
+      "requirement": "Display a recognizable emergency ambulance vehicle."
+    },
+    {
+      "id": "role2",
+      "query": "fuel blowtorch",
+      "requirement": "Display a recognizable fuel blowtorch."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    }
+  ],
+  "t77_124": [
+    {
+      "id": "role1",
+      "query": "kitchen wash basin",
+      "requirement": "Display a recognizable kitchen wash basin."
+    },
+    {
+      "id": "role2",
+      "query": "tall clothes wardrobe",
+      "requirement": "Display a recognizable tall clothes wardrobe."
+    },
+    {
+      "id": "role3",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role4",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_125": [
+    {
+      "id": "role1",
+      "query": "flotation vest",
+      "requirement": "Display a recognizable flotation vest."
+    },
+    {
+      "id": "role2",
+      "query": "stairs with a turn",
+      "requirement": "Display a recognizable stairs with a turn."
+    },
+    {
+      "id": "role3",
+      "query": "open cardboard box",
+      "requirement": "A recognizable open cardboard box."
+    },
+    {
+      "id": "role4",
+      "query": "laptop",
+      "requirement": "A recognizable laptop."
+    },
+    {
+      "id": "role5",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    }
+  ],
+  "t77_126": [
+    {
+      "id": "role1",
+      "query": "delivery panel van",
+      "requirement": "Display a recognizable delivery panel van."
+    },
+    {
+      "id": "role2",
+      "query": "small flowering shrub",
+      "requirement": "Display a recognizable small flowering shrub."
+    },
+    {
+      "id": "role3",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role4",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    },
+    {
+      "id": "role5",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    }
+  ],
+  "t77_127": [
+    {
+      "id": "role1",
+      "query": "spring rodent trap",
+      "requirement": "Display a recognizable spring rodent trap."
+    },
+    {
+      "id": "role2",
+      "query": "wild tea shrub",
+      "requirement": "Display a recognizable wild tea shrub."
+    },
+    {
+      "id": "role3",
+      "query": "microwave oven",
+      "requirement": "A recognizable microwave oven."
+    },
+    {
+      "id": "role4",
+      "query": "round rug",
+      "requirement": "A recognizable round rug."
+    },
+    {
+      "id": "role5",
+      "query": "toy bear",
+      "requirement": "A recognizable toy bear."
+    }
+  ],
+  "t77_128": [
+    {
+      "id": "role1",
+      "query": "transparent top table",
+      "requirement": "Display a recognizable transparent top table."
+    },
+    {
+      "id": "role2",
+      "query": "fortress entrance door",
+      "requirement": "Display a recognizable fortress entrance door."
+    },
+    {
+      "id": "role3",
+      "query": "computer monitor",
+      "requirement": "A recognizable computer monitor."
+    },
+    {
+      "id": "role4",
+      "query": "blue pillow",
+      "requirement": "A recognizable blue pillow."
+    },
+    {
+      "id": "role5",
+      "query": "vintage television",
+      "requirement": "A recognizable vintage television."
+    }
+  ]
+}

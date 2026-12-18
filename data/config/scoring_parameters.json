@@ -1,0 +1,12 @@
+{
+  "encoder": "sentence-transformers/all-mpnet-base-v2",
+  "max_length": 384,
+  "weights": [
+    -1.5604568999101731,
+    1.8348598865143173,
+    1.9039142841992953
+  ],
+  "center": 0.5,
+  "scale": 5,
+  "eligibility": "b > a"
+}

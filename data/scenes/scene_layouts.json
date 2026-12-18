@@ -1,0 +1,7682 @@
+{
+  "t77_001": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_002": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_003": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_004": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_005": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_006": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_007": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_008": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_009": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_010": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_011": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_012": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_013": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_014": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_015": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_016": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_017": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_018": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_019": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_020": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_021": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_022": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_023": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_024": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_025": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_026": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_027": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_028": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_029": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_030": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_031": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_032": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_033": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_034": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_035": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_036": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_037": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_038": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_039": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_040": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_041": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_042": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_043": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_044": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_045": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_046": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_047": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_048": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_049": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_050": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_051": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_052": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_053": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_054": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_055": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_056": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_057": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_058": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_059": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_060": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_061": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_062": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_063": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_064": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_065": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_066": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_067": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_068": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_069": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_070": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_071": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_072": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_073": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_074": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_075": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_076": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_077": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_078": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_079": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_080": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_081": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_082": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_083": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_084": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_085": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_086": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_087": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_088": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_089": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_090": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_091": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_092": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_093": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_094": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_095": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_096": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_097": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_098": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_099": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_100": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_101": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_102": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_103": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_104": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_105": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_106": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_107": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_108": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  },
+  "t77_109": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      }
+    ]
+  },
+  "t77_110": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_111": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_112": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_113": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      }
+    ]
+  },
+  "t77_114": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      }
+    ]
+  },
+  "t77_115": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_116": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_117": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_118": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_119": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_120": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_121": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_122": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_123": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      }
+    ]
+  },
+  "t77_124": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_125": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "cardboardBoxOpen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "laptop"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      }
+    ]
+  },
+  "t77_126": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      }
+    ]
+  },
+  "t77_127": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "kitchenMicrowave"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.1,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "rugRound"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 0.55,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "bear"
+      }
+    ]
+  },
+  "t77_128": {
+    "half_extent_m": 5,
+    "clearance_m": 0.08,
+    "camera_scale": 10,
+    "roles": [
+      {
+        "id": "role1",
+        "xy": [
+          -1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role2",
+        "xy": [
+          1.6,
+          -1.6
+        ],
+        "dimension_m": 1.15,
+        "dimension_axis": -1,
+        "support": "ground"
+      },
+      {
+        "id": "role3",
+        "xy": [
+          0,
+          1.6
+        ],
+        "dimension_m": 0.75,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "computerScreen"
+      },
+      {
+        "id": "role4",
+        "xy": [
+          2.5,
+          1.6
+        ],
+        "dimension_m": 0.6,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "pillowBlue"
+      },
+      {
+        "id": "role5",
+        "xy": [
+          -2.5,
+          1.6
+        ],
+        "dimension_m": 0.8,
+        "dimension_axis": -1,
+        "support": "ground",
+        "asset_id": "televisionVintage"
+      }
+    ]
+  }
+}
